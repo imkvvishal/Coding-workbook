@@ -2,7 +2,7 @@
 
 A portfolio collection of hands-on web development exercises covering browser interfaces, server-side programming, database access, and data exchange. Each folder is a standalone learning project using HTML, CSS, JavaScript, PHP, JavaServer Pages (JSP), Java Servlets, MySQL, XML, or AJAX.
 
-> **Portfolio overview:** This repository documents practical work across core web engineering topics. The examples are independent exercises, not one combined application.
+> **overview:** This repository documents practical work across core web engineering topics. The examples are independent exercises, not one combined application.
 
 ## Project highlights
 
